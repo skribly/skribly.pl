@@ -1,0 +1,62 @@
+# Skribly
+
+> Skribly is an open ecosystem around AI agents and models: Skribly Agent, agent-skills, MCP and shared foundations. Private and non-commercial.
+
+Skribly is an open ecosystem of tools, integrations and apps around AI agents and models, on shared foundations. It is a private, non-commercial project of five co-authors, now open source: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko. Skribly Agent and agent-skills are open source under the MIT licence; the other repositories are private for now. Every page is also available in Polish under /pl/.
+
+## Ecosystem
+
+- Work with AI agents: Skribly Agent (released 1.2.0), agent-skills (released 0.5.0), skribly mcp (released)
+- Local-first, with your own models: On your computer (released), Your own model provider (released), A local model for small jobs (in the next release), Apps on local models (direction)
+- Integrations: agent-skills as a plugin (released 0.5.0), Six trackers in one list (released), MCP tools in Skribly Tracker (in development), MCP gateway (in development), Skribly API (live)
+- Apps on the ecosystem: Skribly Tracker (live), Skribly Hub (live), RecruitScout (live), Skribly Lex (live), Skribly Docs (live), Skribly Help (live), Skribly Blog (live), Skribly Projects (live), Skribly Tools (live), Skribly Status (live), Skribly Trust (live), Skribly Newsletter (live), Skribly Feedback (in development), Skribly Extension (in development), Skribly Bot (in development)
+- Foundations: @skribly/core (released 0.3.0), Skribly UI (live), Skribly ID (live), Infrastructure (in development), Templates and starter (in development)
+
+## Apps
+
+- [Apps](https://skribly.pl/apps/): Skribly Agent runs AI coding agents, Skribly Tracker holds the tasks and agent-skills gives agents the same rules. See what each app does and how they fit.
+- [Download](https://agent.skribly.pl/download/): Download Skribly Agent for macOS, Windows and Linux. Installers update on their own, and each release lists SHA-256 checksums.
+- [Skribly Agent](https://skribly.pl/apps/skribly-agent/): A desktop app for AI coding agents on macOS, Windows and Linux, with no account. Agents use your own logins and tasks become files. See what it does.
+- [Skribly Tracker](https://skribly.pl/apps/skribly-tracker/): An issue tracker in the browser with Kanban boards, time logs, webhooks and a REST API that AI agents can use, on your own server. See how it works.
+- [agent-skills](https://skills.skribly.pl/): 58 portable skills with one installer for 15 AI coding agents, from a tracker ticket to a reviewed, tested commit. Browse and install all the skills.
+
+## Product
+
+- [Features](https://skribly.pl/features/): Everything in Skribly Agent, Skribly Tracker and agent-skills, grouped by job: running agents, tasks, code review, audits and more. Explore every feature.
+- [Integrations](https://skribly.pl/integrations/): Support tables for 13 AI coding agents, six issue trackers, Git hosts, editors, MCP servers and audit tools that work with Skribly. Check your setup.
+- [Skills catalogue](https://skribly.pl/skills/): All 58 agent skills with a description and a category each: workflow, tests, performance, security, docs and more. Pick the right skill for the job.
+- [Agents or terminals](https://skribly.pl/compare/): What Skribly Agent adds to plain terminals and terminal multiplexers like tmux, and when a multiplexer is the better fit for your work. Compare them here.
+- [Changelog](https://skribly.pl/changelog/): What changed in Skribly Agent, Skribly Tracker and agent-skills, rewritten in plain words from the GitHub release notes. See what is new in each release.
+- [Roadmap](https://skribly.pl/roadmap/): What is finished in Skribly, what comes next and what is still missing, taken from the project's own documentation, with no dates promised. See the plan.
+
+## Documentation
+
+The documentation lives at https://docs.skribly.pl. Start from its own index and read the set of the product you need; nothing is repeated here.
+
+- [Documentation index for language models](https://docs.skribly.pl/llms.txt)
+- [Skribly Agent guides](https://docs.skribly.pl/_llms-txt/agent-guides.txt)
+- [Skribly Agent reference](https://docs.skribly.pl/_llms-txt/agent-reference.txt)
+- [Extending Skribly Agent](https://docs.skribly.pl/_llms-txt/extend-the-agent.txt)
+- [agent-skills documentation set](https://docs.skribly.pl/_llms-txt/skills.txt)
+- [Skribly Tracker documentation set](https://docs.skribly.pl/_llms-txt/tracker.txt)
+- [Core documentation set](https://docs.skribly.pl/_llms-txt/core.txt)
+- [UI documentation set](https://docs.skribly.pl/_llms-txt/ui.txt)
+
+## About
+
+- [About](https://skribly.pl/about/): What Skribly is: tools, integrations and apps around AI agents and models on shared foundations, by five co-authors: private, non-commercial, now open source.
+- [Authors](https://skribly.pl/authors/): Skribly is built by Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko, developers from Rzeszów, Poland. Meet the team behind it.
+- [Status](https://skribly.pl/status/): Current versions of Skribly Agent, Skribly Tracker and agent-skills, the parts in development and what comes next. Check where each part of Skribly stands.
+- [Contact](https://skribly.pl/contact/): Write to the authors of Skribly about the project, privacy, accessibility or security. We answer in English and Polish. Find the email address here.
+
+## Support
+
+- [FAQ](https://skribly.pl/faq/): Short answers about Skribly: availability, supported AI agents, issue trackers, privacy and how every decision stays with you. Find your answer here.
+- [Help](https://skribly.pl/help/): How to get started with Skribly, what you need on your computer, how to solve common problems, and a short glossary of terms. Start with the first steps.
+
+## Optional
+
+- [Privacy policy](https://skribly.pl/privacy/): The Skribly website has no accounts, no analytics and no ads. See which two settings cookies it sets, what stays in your browser and how to reach us.
+- [Accessibility statement](https://skribly.pl/accessibility/): How the Skribly website is built and tested for WCAG 2.2 AA as a target: contrast, keyboard use, the accessibility panel and motion. Report a problem here.
+- [Security](https://skribly.pl/security/): How to report a security problem in Skribly, what to keep in mind when you test, and how this website and the Skribly apps protect you. Report it here.
+- [Licences](https://skribly.pl/licenses/): The open source software and fonts that the Skribly website ships, each with its licence, its repository and the full licence text. Browse the list.
