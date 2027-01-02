@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>New releases of Skribly ID</title>
+    <link>https://skribly.pl/changelog/</link>
+    <description>What changed in each app, rewritten in plain words from the GitHub release notes. Releases with no visible change are left out.</description>
+    <language>en</language>
+    <atom:link href="https://skribly.pl/changelog/id.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Skribly ID 0.3.2</title>
+      <link>https://skribly.pl/changelog/#id-0.3.2</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#id-0.3.2</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Any photo can be your account picture, also one straight from a phone. The browser crops and shrinks it before it is sent.&lt;/li&gt;&lt;li&gt;A saved picture is shown on the account page and in the other Skribly apps.&lt;/li&gt;&lt;li&gt;When something on the account page fails, the page says so in your language and loads again.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.3.1</title>
+      <link>https://skribly.pl/changelog/#id-0.3.1</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#id-0.3.1</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Changing the password, resetting it or signing out on all other devices now also ends sign-ins that were still under way at that moment.&lt;/li&gt;&lt;li&gt;The second step of a sign-in belongs to the one password check that began it.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.3.0</title>
+      <link>https://skribly.pl/changelog/#id-0.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#id-0.3.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Change your password on the account page with the current one, and with the second step when your account has one.&lt;/li&gt;&lt;li&gt;&quot;Sign out on all other devices&quot; ends every other session and every access an app was given in one step.&lt;/li&gt;&lt;li&gt;Safer sign-in: a sign-in that was still running when the password changed no longer goes through, and old reset links stop working.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.2.0</title>
+      <link>https://skribly.pl/changelog/#id-0.2.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#id-0.2.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;The account page has clear sections: a security checklist, profile, password, two-step sign-in, passkeys, devices, organisations and apps with access.&lt;/li&gt;&lt;li&gt;&quot;Sign out&quot; is a visible button on every page, at every width.&lt;/li&gt;&lt;li&gt;Other apps open the right section of your account, with a way back.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.1.1</title>
+      <link>https://skribly.pl/changelog/#id-0.1.1</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#id-0.1.1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Clearer error pages and mail, and fixes in the reading of organisations.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.1.0</title>
+      <link>https://skribly.pl/changelog/#id-0.1.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#id-0.1.0</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Skribly ID is live at id.skribly.pl: one account for every Skribly app.&lt;/li&gt;&lt;li&gt;Passkeys and two-factor sign-in, a list of your sessions and a consent screen that names every right an app asks for.&lt;/li&gt;&lt;li&gt;Organisations with invitations, in Polish and English.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

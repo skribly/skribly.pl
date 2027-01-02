@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nowe wydania w Skribly</title>
+    <link>https://skribly.pl/pl/changelog/</link>
+    <description>Co zmieniło się w każdej aplikacji, opisane prostymi słowami na podstawie notatek wydań z GitHuba. Wydania bez widocznych zmian pomijamy.</description>
+    <language>pl</language>
+    <atom:link href="https://skribly.pl/pl/changelog/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Skribly Agent 1.5.0</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.5.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.5.0</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Recenzja drugiego agenta: inny agent czyta zmiany z czatu i podaje najwyżej pięć uwag, a Popraw odsyła autorowi te, które zostawisz.&lt;/li&gt;&lt;li&gt;Czaty, które Claude Code, Codex i Copilot CLI trzymają na tym komputerze, są w panelu agenta. Wybierz czat i pisz dalej w tej samej sesji. Czat Claude Code w przeglądarce dodasz z linku; jego odpowiedzi czytasz na claude.ai.&lt;/li&gt;&lt;li&gt;Automatyczna praca dla Claude czeka, gdy jego limit się kończy, i mówi, dlaczego i do kiedy. To, co uruchamiasz ręcznie, nie czeka, poza dalszymi krokami Claude w potoku.&lt;/li&gt;&lt;li&gt;Jeden porządny wiersz pod polem wiadomości: załącznik, model, tryb uprawnień i wysyłanie. Reszta jest w jednym menu z nazwami, a modele mają czytelne nazwy.&lt;/li&gt;&lt;li&gt;Długie sekcje Ustawień są podzielone na zakładki.&lt;/li&gt;&lt;li&gt;Antigravity pamięta rozmowę w czacie i pokazuje narzędzia, których używa, a aplikacja wie, czy jesteś zalogowany.&lt;/li&gt;&lt;li&gt;Jedno zadanie dla kilku agentów startuje po kliknięciu ich kart, każdy ma własny worktree, a czat, który skończył poza ekranem, jest w skrzynce.&lt;/li&gt;&lt;li&gt;Gałąź z niezapisaną pracą nie jest już nazywana scaloną.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.4.1</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.4.1</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.4.1</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Cursor odpowiada w czacie w Windows: wiadomość z kilkoma wierszami do niego dociera, a pytanie o zaufanie do folderu już go nie zatrzymuje. Gdy agent milczy przez minutę, czat mówi, co sprawdzić.&lt;/li&gt;&lt;li&gt;Cofnięcie i kopia czatu przeszły z dużych przycisków do menu … przy wiadomości, więc drugi czat nie otwiera się już przez pomyłkę.&lt;/li&gt;&lt;li&gt;Tryby uprawnień robią to, co mówią. Cursor, Antigravity i Claude Code mają tryb Auto, a menu pokazuje tylko to, co agent ma. Otwarty czat Cursora w trybie Akceptuj edycje nie uruchamia już poleceń; przełącz go na Auto, jeśli ma to robić.&lt;/li&gt;&lt;li&gt;Kopiowanie i wklejanie w terminalu: w Windows i Linuksie Ctrl+C kopiuje zaznaczony tekst, a bez zaznaczenia nadal zatrzymuje program. Prawy przycisk myszy daje kopiowanie i wklejanie w każdym systemie.&lt;/li&gt;&lt;li&gt;Narzędzia deweloperskie otwierają się obok strony albo pod nią, z linią do przeciągania, zamiast w osobnym oknie.&lt;/li&gt;&lt;li&gt;Nowa sesja zaczyna się jako czat i pamięta tryb, który potem wybierzesz.&lt;/li&gt;&lt;li&gt;Podgląd sesji nie zasłania już ikon paska bocznego, przyciski zostają w wąskim panelu, a zaznaczony tekst, wiersz pod kursorem i aktywna karta są dobrze widoczne.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.4.0</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.4.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.4.0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Instalacja i logowanie jednym kliknięciem: kliknij brakującego agenta, a aplikacja go zainstaluje, razem z Node.js lub Pythonem, jeśli ich potrzebuje, i otworzy jego logowanie.&lt;/li&gt;&lt;li&gt;Dwóch nowych agentów: Grok Build, następca Cursor CLI, i Antigravity CLI. Cursor Agent zostaje. W Windows Cursor Agent nie przyjmuje w tej wersji wiadomości z kilkoma wierszami.&lt;/li&gt;&lt;li&gt;Nowy widok Praca agentów: co agenci zrobili jednego dnia, co czeka na Ciebie, co się nie udało i co się skończyło, ze zmienionymi plikami, commitami, tokenami i podsumowaniem do skopiowania.&lt;/li&gt;&lt;li&gt;Porządek w sesjach: archiwum z wyszukiwaniem, etykiety, notatki, własna kolejność, zakładki przy odpowiedziach i przenoszenie czatu do innego projektu razem z wiadomościami.&lt;/li&gt;&lt;li&gt;Jedna wiadomość do kilku modeli naraz; każdy dostaje osobną sesję i osobne drzewo robocze.&lt;/li&gt;&lt;li&gt;Porównanie dowolnych dwóch commitów albo dwóch tur, lista drzew roboczych, które wejdą w konflikt, i ostrzeżenie, gdy dwie sesje zmieniają ten sam plik. Jeden przycisk zatrzymuje wszystkich agentów.&lt;/li&gt;&lt;li&gt;Podgląd obrazów i załączników, diagramy Mermaid i wzory LaTeX. W przeglądarce znajdziesz tekst na stronie i wskażesz element do czatu.&lt;/li&gt;&lt;li&gt;Dużo poprawek w pasku bocznym, oknie nowej sesji, paskach przewijania i podpowiedziach, większość w Windows.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.3.1</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.3.1</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.3.1</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Da się połączyć Skribly Tracker: pusty adres w ustawieniach trackerów zadań oznacza tracker.skribly.pl, a przycisk tokenów otwiera tokeny Twojego profilu. Konto zapisane wcześniej trzyma stary adres, więc zmień go w ustawieniach.&lt;/li&gt;&lt;li&gt;Widać kółko ładowania na przycisku, na przykład podczas instalowania umiejętności.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.10.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.10.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.10.0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Na liście zadań najwięcej miejsca ma tytuł, a etykiety stoją na jego końcu; typ i priorytet to ikony, a włączone filtry można zdejmować pojedynczo.&lt;/li&gt;&lt;li&gt;Przycisk nowego zadania jest jeden, w górnym pasku, i zaczyna od projektu, w którym jesteś, a kolumny tablicy dzielą między siebie szerokość ekranu.&lt;/li&gt;&lt;li&gt;Strona zadania pokazuje najpierw to, co jest uzupełnione, a formularze otwierają się z przycisków.&lt;/li&gt;&lt;li&gt;Raport czasu zaczyna się od stopera i przycisku „Zarejestruj czas”, więc godziny wpiszesz bez otwierania zadania.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.9.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.9.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.9.0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;„Agenci AI” to teraz strona, z której prowadzisz swoich agentów: najpierw to, co czeka na Twoją odpowiedź, potem trwające sesje, praca do zatwierdzenia i to, co skończyło się dziś.&lt;/li&gt;&lt;li&gt;Pasek u góry pokazuje sesje i zgłoszony koszt miesiąca oraz to, jak blisko limitu jest każdy projekt.&lt;/li&gt;&lt;li&gt;Przed pierwszą sesją strona prowadzi przez trzy kroki, z poleceniami do skopiowania dla Claude Code, Codeksa i Skribly Agenta.&lt;/li&gt;&lt;li&gt;Sekrety webhooków są zapisane w postaci zaszyfrowanej, a tokeny API usypiają, gdy ich właściciel nie loguje się przez 30 dni.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.8.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.8.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.8.0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Kalendarz: zadania z terminem obok wydarzeń z Twojego kalendarza Google, Outlook lub iCloud, w widoku miesiąca, tygodnia albo listy. Podłączasz go prywatnym adresem iCal, a wydarzenia widzisz tylko Ty.&lt;/li&gt;&lt;li&gt;Jedno kliknięcie robi z wydarzenia zadanie. Reguła, na początku wyłączona, robi to za Ciebie dla wpisów, które zaczynają się od wybranego słowa.&lt;/li&gt;&lt;li&gt;Dwie strony na telefon: „Dziś i jutro” z odhaczaniem tego, co ma termin, oraz „Do zatwierdzenia” z gotową pracą agentów AI.&lt;/li&gt;&lt;li&gt;Pasek boczny ma papierowe tło stron Skribly i literę w innym kolorze dla każdego projektu.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Hub 0.5.0</title>
+      <link>https://skribly.pl/pl/changelog/#hub-0.5.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#hub-0.5.0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;Strona startowa pokazuje organizację jednym spojrzeniem: ludzi, aktywność w kolejnych dniach, ostatnie zmiany, Twoje konto i aplikacje.&lt;/li&gt;&lt;li&gt;Gdy strona „Dziś” czeka na drugi krok logowania, mówi o tym raz i prowadzi do miejsca, w którym go włączysz.&lt;/li&gt;&lt;li&gt;Strona audytu szuka po osobie, aplikacji, akcji i dniu, a pasujące wpisy pobiera jako CSV.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.3.2</title>
+      <link>https://skribly.pl/pl/changelog/#id-0.3.2</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#id-0.3.2</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Zdjęciem konta może być dowolne zdjęcie, także prosto z telefonu. Przeglądarka przycina je i zmniejsza przed wysłaniem.&lt;/li&gt;&lt;li&gt;Zapisane zdjęcie widać na stronie konta i w innych aplikacjach Skribly.&lt;/li&gt;&lt;li&gt;Gdy coś na stronie konta się nie uda, strona mówi o tym w Twoim języku i wczytuje się ponownie.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.7.0</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.7.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.7.0</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;Pięć nowych skilli: &lt;code&gt;api-design&lt;/code&gt;, &lt;code&gt;data-modeling&lt;/code&gt;, &lt;code&gt;observability&lt;/code&gt;, &lt;code&gt;incident&lt;/code&gt; i &lt;code&gt;prompt-evals&lt;/code&gt;. Katalog ma ich 65.&lt;/li&gt;&lt;li&gt;Piętnaście skilli jest głębszych: mają tabele decyzji, pełne przykłady i skrypty, które znajdują niestabilne testy, słabe testy i kod zmieniany zbyt często.&lt;/li&gt;&lt;li&gt;&lt;code&gt;wcag-audit&lt;/code&gt; sam sprawdza wielkość celów i widoczny fokus, obok axe-core.&lt;/li&gt;&lt;li&gt;Opcja z literówką jest odrzucana, zanim coś zostanie zapisane, więc pomyłka w &lt;code&gt;--dry-run&lt;/code&gt; niczego już nie zainstaluje.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.3.0</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.3.0</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Wiesz, kto na Ciebie czeka: stan Claude Code, Codex, Gemini CLI i Cursora może pochodzić z hooków samego agenta, skończone sesje można oznaczyć jako załatwione, sesje z różnych projektów połączyć w grupy, a Ctrl+Tab przełącza między ostatnio używanymi.&lt;/li&gt;&lt;li&gt;Sesja otwiera się we własnym oknie z terminalem, zmienionymi plikami i ich różnicami, a agent z rejestru Agent Client Protocol działa w panelu z jego planem, przebiegiem rozmowy i zgodami.&lt;/li&gt;&lt;li&gt;Wygodniejszy czat: ukryj pracę agenta, szukaj w rozmowie, otwórz czat poboczny, kolejkuj wiadomości, wspomnij sesję, pull request lub model i wróć do dawnej sesji jako czatu.&lt;/li&gt;&lt;li&gt;Klucz API o znanej postaci, wklejony albo zacytowany do czatu, zmienia się w znacznik, a agent dostaje go jako zmienną, nie w treści. Tego, co wpisujesz w terminalu, aplikacja nie sprawdza. Prywatne dane można ukryć na czas udostępniania ekranu.&lt;/li&gt;&lt;li&gt;Commit, push i pull request w jednym potwierdzonym kroku, także jako szkic, a agent może przygotować trasę przeglądu zmian.&lt;/li&gt;&lt;li&gt;Podgląd czatów i terminali w telefonie w sieci lokalnej. Widok jest domyślnie wyłączony i wyłącza się po każdym ponownym starcie aplikacji, a link dla gościa pokazuje tylko jeden czat.&lt;/li&gt;&lt;li&gt;Limity użycia Claude Code i Codex są na pasku tytułu, a sesja może ruszyć dalej po odnowieniu limitu.&lt;/li&gt;&lt;li&gt;Wtyczki przeniesiesz jako profil, a samego Agenta zmienisz w osobnej wersji deweloperskiej. Kod wtyczek działa w piaskownicy na macOS, a na Linuksie z programem bubblewrap; Windows jeszcze jej nie ma i najpierw pyta o zgodę. Wtyczki nie instalują już pakietów npm.&lt;/li&gt;&lt;li&gt;Poprawki bezpieczeństwa: sklonowane repozytorium nie wyprowadzi już aplikacji poza projekt przez dowiązania symboliczne, a w Windows treść polecenia dla agenta nie wykona się jako polecenie cmd.exe.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.7.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.7.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.7.0</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Odpowiesz agentowi kodującemu na stronie jego zadania: znacznik mówi, że czeka, a Twoja wiadomość trafia prosto do jego sesji.&lt;/li&gt;&lt;li&gt;Dziennik sesji pokazuje, kto dodał każdy wpis: osoba czy agent.&lt;/li&gt;&lt;li&gt;Każde zadanie ma plik TASK.md z opisem i komentarzami, na którym agent może pracować.&lt;/li&gt;&lt;li&gt;Strona zadania jest spokojniejsza, a zapis pracy pokazuje koszt każdego modelu i jest czytelny na telefonie.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.6.0</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.6.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.6.0</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;Opcjonalny zapis pracy: za Twoją zgodą hook pokazuje w zadaniu Skribly Trackera, ile tokenów zużył Claude Code lub Codex, a dla Claude Code także które sprawdzenia przeszły. Domyślnie jest wyłączony i nie wysyła poleceń, odpowiedzi ani plików.&lt;/li&gt;&lt;li&gt;&lt;code&gt;agent-skills mcp&lt;/code&gt; uruchamia lokalny serwer tylko do odczytu, dzięki któremu agent przeszuka katalog skilli.&lt;/li&gt;&lt;li&gt;Strażnik dla każdego agenta odrzuca push prosto na &lt;code&gt;main&lt;/code&gt;, force push i sekret w śledzonym pliku.&lt;/li&gt;&lt;li&gt;Strażnicy Codexa działają też z podfolderu, a długie teksty z trackera i strony czytają się od razu, a nie sekundami.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Hub 0.4.0</title>
+      <link>https://skribly.pl/pl/changelog/#hub-0.4.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#hub-0.4.0</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;Nowa strona „Dziś”: siatka widżetów z Twoich aplikacji, które dodajesz, przesuwasz, powiększasz i ustawiasz myszą, klawiaturą albo z menu.&lt;/li&gt;&lt;li&gt;Pierwsze widżety daje Tracker: Twoje otwarte zadania, terminy w tym tygodniu i dzisiejsze sesje agentów.&lt;/li&gt;&lt;li&gt;Każda osoba ma własny układ, a właściciel lub administrator ustawia ten, od którego zaczynają nowe osoby.&lt;/li&gt;&lt;li&gt;Wykres aktywności jest czytelny na telefonie.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.6.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.6.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.6.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Członkowie i role w projekcie: decydujesz, kto widzi projekt, kto w nim pracuje i kto nim zarządza.&lt;/li&gt;&lt;li&gt;Wiki w każdym projekcie, z drzewem stron i wcześniejszymi wersjami każdej z nich.&lt;/li&gt;&lt;li&gt;Wykres Gantta się przesuwa: przeciągasz pasek, żeby zmienić daty, i łączysz zadania, które ruszają po zakończeniu innych.&lt;/li&gt;&lt;li&gt;Podprojekty oraz wykresy utworzonych i zamkniętych zadań w przeglądzie projektu.&lt;/li&gt;&lt;li&gt;Miejsce na zapis pracy agenta kodującego przy zadaniu: sesje, tokeny, sprawdzenia i zgody, z miesięcznym limitem na projekt. Agenci zaczną go wysyłać od następnego wydania.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.5.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.5.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.5.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Nowy wygląd: podpisany pasek boczny, który się zwija, jeden górny pasek z wyszukiwarką i przyciskiem „Nowe zadanie”, a na telefonie wysuwane menu.&lt;/li&gt;&lt;li&gt;Nowa strona startowa: Twoje zadania ze zmianą statusu w wierszu, terminy na siedem dni, zadania utworzone i zamknięte w ośmiu tygodniach oraz postęp każdego projektu.&lt;/li&gt;&lt;li&gt;Dane konta, hasło, logowanie dwuetapowe i urządzenia są o jedno kliknięcie dalej, w Skribly ID, a „Wyloguj się” to wyraźny przycisk.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Hub 0.3.0</title>
+      <link>https://skribly.pl/pl/changelog/#hub-0.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#hub-0.3.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;Strona startowa dla każdego: Twoje aplikacje i ich stan, ludzie i role w organizacji, a dla administratorów także aktywność według dni.&lt;/li&gt;&lt;li&gt;Ta sama rama co w Trackerze: pasek boczny, jeden górny pasek z wyszukiwarką i przełącznik aplikacji.&lt;/li&gt;&lt;li&gt;Przejścia do danych konta, hasła, logowania dwuetapowego i urządzeń w Skribly ID oraz wyraźny przycisk „Wyloguj się”.&lt;/li&gt;&lt;li&gt;Token dostępu po terminie jest oznaczony jako wygasły.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.3.1</title>
+      <link>https://skribly.pl/pl/changelog/#id-0.3.1</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#id-0.3.1</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Zmiana hasła, reset i wylogowanie na wszystkich innych urządzeniach kończą teraz także logowania, które właśnie trwały.&lt;/li&gt;&lt;li&gt;Drugi krok logowania należy do tego jednego sprawdzenia hasła, od którego się zaczął.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.3.0</title>
+      <link>https://skribly.pl/pl/changelog/#id-0.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#id-0.3.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Zmiana hasła na stronie konta: podajesz obecne hasło, a gdy konto ma logowanie dwuetapowe, także drugi krok.&lt;/li&gt;&lt;li&gt;„Wyloguj na wszystkich innych urządzeniach” kończy jednym krokiem wszystkie inne sesje i dostęp nadany aplikacjom.&lt;/li&gt;&lt;li&gt;Bezpieczniejsze logowanie: logowanie rozpoczęte przed zmianą hasła już nie przejdzie, a stare linki do resetu przestają działać.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.2.0</title>
+      <link>https://skribly.pl/pl/changelog/#id-0.2.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#id-0.2.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Strona konta ma czytelne sekcje: listę zabezpieczeń, profil, hasło, logowanie dwuetapowe, klucze dostępu, urządzenia, organizacje i aplikacje z dostępem.&lt;/li&gt;&lt;li&gt;„Wyloguj się” to widoczny przycisk na każdej stronie i przy każdej szerokości.&lt;/li&gt;&lt;li&gt;Inne aplikacje otwierają właściwą sekcję konta i pozwalają wrócić.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly UI 0.3.1</title>
+      <link>https://skribly.pl/pl/changelog/#ui-0.3.1</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#ui-0.3.1</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly UI</category>
+      <description>&lt;ul&gt;&lt;li&gt;Podgląd zdjęć powiększa jednym kliknięciem, a strzałki wróciły na obie krawędzie.&lt;/li&gt;&lt;li&gt;Menu i okienka w podglądach widać w całości.&lt;/li&gt;&lt;li&gt;Każda strona Skribly stoi na kolorze swojego znaku, w dzień i w nocy, z ruchomym nagłówkiem, który można zatrzymać.&lt;/li&gt;&lt;li&gt;Przewodnik po aplikacji trzyma swoje okno na ekranie.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.4.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.4.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.4.0</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Import zadań z pliku CSV: dopasuj kolumny, zobacz, co powstanie, i wczytaj do 2000 wierszy.&lt;/li&gt;&lt;li&gt;Własne pola w projekcie i typie zadania: tekst, liczby, daty, tak lub nie i listy.&lt;/li&gt;&lt;li&gt;Administrator ustala, jaki status może nastąpić po jakim, osobno dla każdego typu zadania.&lt;/li&gt;&lt;li&gt;Zmiana wielu zadań naraz, menu wiersza i zapis listy do CSV.&lt;/li&gt;&lt;li&gt;Historia zadania pokazuje, co zmieniło się w opisie, kto oddał zadanie agentowi i kto je odebrał.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Hub 0.2.0</title>
+      <link>https://skribly.pl/pl/changelog/#hub-0.2.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#hub-0.2.0</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;Narzędzia Huba są dostępne dla agentów przez bramkę Skribly MCP, z uprawnieniami zalogowanej osoby.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.1.1</title>
+      <link>https://skribly.pl/pl/changelog/#id-0.1.1</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#id-0.1.1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Czytelniejsze strony błędów i wiadomości oraz poprawki w odczycie organizacji.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.3.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.3.0</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Wykres Gantta, kalendarz, wersje i plan wydań w każdym projekcie.&lt;/li&gt;&lt;li&gt;Podzadania z datą rozpoczęcia i postępem oraz relacje między zadaniami.&lt;/li&gt;&lt;li&gt;Zapisane widoki listy zadań, grupowane według projektu, typu, statusu, priorytetu lub osoby.&lt;/li&gt;&lt;li&gt;Nowy raport czasu; zapisany czas można poprawić i usunąć.&lt;/li&gt;&lt;li&gt;Skrzynka powiadomień i sesje agentów śledzone na żywo na stronie zadania.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.5.0</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.5.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.5.0</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;code&gt;prove-tests&lt;/code&gt; pokazuje, czy test nie przechodzi bez Twojej zmiany, więc zielony wynik coś znaczy.&lt;/li&gt;&lt;li&gt;&lt;code&gt;vet-dependency&lt;/code&gt; sprawdza pakiet, zanim agent go zainstaluje: wiek, pobrania i znane luki.&lt;/li&gt;&lt;li&gt;&lt;code&gt;agent-config-audit&lt;/code&gt; i &lt;code&gt;agent-skills audit&lt;/code&gt; sprawdzają ustawienia agentów w repozytorium i każdy zainstalowany skill.&lt;/li&gt;&lt;li&gt;Strażnicy odrzucają więcej groźnych poleceń i działają w folderach ze spacją w nazwie.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.2.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.2.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.2.0</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Skribly Tracker działa pod adresem tracker.skribly.pl, a logowanie idzie przez Skribly ID.&lt;/li&gt;&lt;li&gt;Nowy wygląd wspólny z innymi aplikacjami Skribly: dzienny, nocny i w wysokim kontraście.&lt;/li&gt;&lt;li&gt;Zadanie można oddać agentowi, a jego sesje zostają przy zadaniu.&lt;/li&gt;&lt;li&gt;Podpowiedzi podobnych zadań podczas pisania nowego.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Hub 0.1.0</title>
+      <link>https://skribly.pl/pl/changelog/#hub-0.1.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#hub-0.1.0</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;Skribly Hub działa pod adresem hub.skribly.pl: produkty, repozytoria i domeny organizacji w jednym miejscu.&lt;/li&gt;&lt;li&gt;Strona organizacji z zaproszeniami i ustawienia, których język przechodzi do innych aplikacji.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.1.0</title>
+      <link>https://skribly.pl/pl/changelog/#id-0.1.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#id-0.1.0</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Skribly ID działa pod adresem id.skribly.pl: jedno konto do wszystkich aplikacji Skribly.&lt;/li&gt;&lt;li&gt;Klucze dostępu i logowanie dwuskładnikowe, lista sesji i ekran zgody, który nazywa każde uprawnienie aplikacji.&lt;/li&gt;&lt;li&gt;Organizacje z zaproszeniami, po polsku i po angielsku.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly UI 0.3.0</title>
+      <link>https://skribly.pl/pl/changelog/#ui-0.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#ui-0.3.0</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly UI</category>
+      <description>&lt;ul&gt;&lt;li&gt;Tabele wybierają układ na telefonie: przewijanie, karty albo najważniejsze kolumny.&lt;/li&gt;&lt;li&gt;Edytor tekstu, jeden wspólny pasek boczny i rama strony, która korzysta z szerokich ekranów.&lt;/li&gt;&lt;li&gt;Nowe elementy stron: przycisk wsparcia, pasy na całą szerokość i znaki aplikacji.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.2.0</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.2.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.2.0</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Zbuduj rozszerzenie, opisując je: w Rozbuduj agenta napisz życzenie, wybierz Claude Code albo Codex, sprawdź limit czasu i budżet, a Twój agent zbuduje wtyczkę w jej folderze pod strażnikiem aplikacji.&lt;/li&gt;&lt;li&gt;Agent pyta Cię, zanim uruchomi własny kod wtyczki albo zainstaluje pakiet; panel obok jego terminala pokazuje pozostały czas, koszt sesji i zapisane kroki, a aplikacja zatrzymuje agenta po limicie czasu albo budżetu.&lt;/li&gt;&lt;li&gt;Każdy skończony krok jest zapisywany w historii wtyczki, a na końcu otwiera się strona przeglądu; nic nie zostaje włączone samo. Zmień to rozszerzenie przechodzi tę samą drogę z kolejnym życzeniem.&lt;/li&gt;&lt;li&gt;Wtyczki przetrwają aktualizacje aplikacji: wtyczka zbudowana dla innej wersji API wtyczek jest wyłączana z podanym powodem, a Twój agent może ją zaktualizować, wbudowany element wygrywa z elementem wtyczki o tym samym identyfikatorze, a uprawnienia, historia i włączone wtyczki zostają.&lt;/li&gt;&lt;li&gt;Instalacja jednym poleceniem, przez Homebrew albo przez Scoop, bez ostrzeżenia przy pierwszym uruchomieniu.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.1.0</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.1.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.1.0</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Skribly Agent jest publiczny: kod jest na GitHubie na licencji MIT, instalatory na macOS, Windows i Linuksa są na agent.skribly.pl, a aplikacja aktualizuje się sama bez tokenu.&lt;/li&gt;&lt;li&gt;Wtyczki z własnym kodem, każda przeglądana przed uruchomieniem, z uprawnieniami zaznaczanymi pojedynczo, historią z przywracaniem i piaskownicą.&lt;/li&gt;&lt;li&gt;Podpowiedzi promptów podczas pisania, skille otwartego projektu z przełącznikiem na projekt i jedna lista „Czeka na Ciebie” dla agentów i zadań.&lt;/li&gt;&lt;li&gt;Jeśli masz 1.0.x, zainstaluj 1.1.0 raz ręcznie; kolejne wersje przyjdą same.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.4.0</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.4.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.4.0</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;agent-skills jest publiczne: zainstalujesz je jednym poleceniem npx, bez klonowania, konta i pakietu npm, albo jako wtyczkę Claude Code, Codexa lub Gemini CLI.&lt;/li&gt;&lt;li&gt;&lt;code&gt;agent-skills update&lt;/code&gt; przenosi klon na najnowsze wydanie i odświeża każdą instalację.&lt;/li&gt;&lt;li&gt;Osiemnaście nowych skilli, razem 57, i 15 agentów zamiast 7: dochodzą Antigravity CLI, Kiro, Junie, Augment, Cline, Continue, Trae i Zed.&lt;/li&gt;&lt;li&gt;&lt;code&gt;agent-skills init&lt;/code&gt; przygotowuje projekt ze skillami pasującymi do jego stosu, a strażnicy pytają Cię, zanim agent usunie pliki albo osłabi test.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.3.0</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.3.0</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;Każdy skill trzyma się wspólnego formatu Agent Skills, z licencją i wymaganiami, sprawdzanego oficjalnym walidatorem.&lt;/li&gt;&lt;li&gt;Każdy agent widzi każdy skill raz, a Windsurf instaluje się jako Devin Desktop.&lt;/li&gt;&lt;li&gt;Skille nie uruchamiają programów z folderu projektu, więc są bezpieczniejsze na Windowsie.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly UI 0.1.0</title>
+      <link>https://skribly.pl/pl/changelog/#ui-0.1.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#ui-0.1.0</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly UI</category>
+      <description>&lt;ul&gt;&lt;li&gt;Pierwsza oznaczona wersja zestawu interfejsu: komponenty, ikony i motywy wspólne dla wszystkich aplikacji i stron Skribly.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.27</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.1.27</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.1.27</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;README podaje rolę każdego z pięciu autorów.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.0.37</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.0.37</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.0.37</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Panel po prawej z narzędziami sesji i klonowanie repozytorium z linku.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.0.36</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.0.36</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.0.36</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Czaty wracają po ponownym uruchomieniu.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.0.35</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.0.35</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.0.35</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Podgląd wszystkich agentów na żywo, wgląd w sesję i szybkie przejście do agentów, którzy czekają na Ciebie.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.0.33</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.0.33</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.0.33</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Ikony w pasku menu są w każdej zbudowanej wersji.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.0.32</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.0.32</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.0.32</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Nowa sekcja Dostępność w Ustawieniach: rozmiar tekstu interfejsu, wysoki kontrast, ograniczony ruch, podkreślone linki, wyraźny wskaźnik fokusu i przywracanie ustawień.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.20</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.1.20</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.1.20</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Każda strona ma panel dostępności z rozmiarem tekstu, kontrastem, czcionkami i ruchem.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.0.30</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.0.30</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.0.30</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Aplikacja przyjmuje nazwę Skribly Agent. Istniejące instalacje zachowują ustawienia, tokeny, sesje i logowania.&lt;/li&gt;&lt;li&gt;Wszystkie teksty interfejsu są zaktualizowane po polsku i angielsku.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.16</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.1.16</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.1.16</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Interfejs i logo przyjmują nazwę Skribly.&lt;/li&gt;&lt;li&gt;Webhooki wysyłają nagłówki &lt;code&gt;X-Skribly&lt;/code&gt; obok starszych, więc istniejące odbiorniki działają dalej.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.2.5</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.2.5</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.2.5</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;Identyfikator trackera to teraz &lt;code&gt;skribly&lt;/code&gt;. Starsze nazwy i dane logowania działają dalej.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.0.27</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.0.27</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.0.27</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Skribly Tracker staje się domyślnym trackerem.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.0.26</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.0.26</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.0.26</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Nowe ikony zasobnika i okna we własnym kolorze akcentu aplikacji.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.0.23</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.0.23</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.0.23</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Interfejs można przetłumaczyć online na dowolny język, a tłumaczenie zostaje dostępne bez sieci.&lt;/li&gt;&lt;li&gt;Zaloguj się do GitHuba, GitLaba, Bitbucketa, Gitea lub Azure DevOps, żeby zobaczyć prawdziwą aktywność commitów.&lt;/li&gt;&lt;li&gt;Węzły potoku można powiększać i rozwijać.&lt;/li&gt;&lt;li&gt;Instalacje pokazują pasek postępu, upływający czas i ostatnią linię wyjścia.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.0.19</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.0.19</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.0.19</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Monitorowanie Dockera, instalacje jednym kliknięciem, integracja z Cursor i pull requestami GitHuba oraz wprowadzenie dla nowych osób.&lt;/li&gt;&lt;li&gt;Panel boczny widoku Kod można zmieniać rozmiarem.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Agent 1.0.15</title>
+      <link>https://skribly.pl/pl/changelog/#agent-1.0.15</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#agent-1.0.15</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Agent</category>
+      <description>&lt;ul&gt;&lt;li&gt;Niepodpisane wersje na macOS aktualizują się na miejscu.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

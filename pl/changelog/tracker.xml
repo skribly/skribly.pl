@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nowe wydania: Skribly Tracker</title>
+    <link>https://skribly.pl/pl/changelog/</link>
+    <description>Co zmieniło się w każdej aplikacji, opisane prostymi słowami na podstawie notatek wydań z GitHuba. Wydania bez widocznych zmian pomijamy.</description>
+    <language>pl</language>
+    <atom:link href="https://skribly.pl/pl/changelog/tracker.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Skribly Tracker 0.10.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.10.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.10.0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Na liście zadań najwięcej miejsca ma tytuł, a etykiety stoją na jego końcu; typ i priorytet to ikony, a włączone filtry można zdejmować pojedynczo.&lt;/li&gt;&lt;li&gt;Przycisk nowego zadania jest jeden, w górnym pasku, i zaczyna od projektu, w którym jesteś, a kolumny tablicy dzielą między siebie szerokość ekranu.&lt;/li&gt;&lt;li&gt;Strona zadania pokazuje najpierw to, co jest uzupełnione, a formularze otwierają się z przycisków.&lt;/li&gt;&lt;li&gt;Raport czasu zaczyna się od stopera i przycisku „Zarejestruj czas”, więc godziny wpiszesz bez otwierania zadania.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.9.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.9.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.9.0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;„Agenci AI” to teraz strona, z której prowadzisz swoich agentów: najpierw to, co czeka na Twoją odpowiedź, potem trwające sesje, praca do zatwierdzenia i to, co skończyło się dziś.&lt;/li&gt;&lt;li&gt;Pasek u góry pokazuje sesje i zgłoszony koszt miesiąca oraz to, jak blisko limitu jest każdy projekt.&lt;/li&gt;&lt;li&gt;Przed pierwszą sesją strona prowadzi przez trzy kroki, z poleceniami do skopiowania dla Claude Code, Codeksa i Skribly Agenta.&lt;/li&gt;&lt;li&gt;Sekrety webhooków są zapisane w postaci zaszyfrowanej, a tokeny API usypiają, gdy ich właściciel nie loguje się przez 30 dni.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.8.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.8.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.8.0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Kalendarz: zadania z terminem obok wydarzeń z Twojego kalendarza Google, Outlook lub iCloud, w widoku miesiąca, tygodnia albo listy. Podłączasz go prywatnym adresem iCal, a wydarzenia widzisz tylko Ty.&lt;/li&gt;&lt;li&gt;Jedno kliknięcie robi z wydarzenia zadanie. Reguła, na początku wyłączona, robi to za Ciebie dla wpisów, które zaczynają się od wybranego słowa.&lt;/li&gt;&lt;li&gt;Dwie strony na telefon: „Dziś i jutro” z odhaczaniem tego, co ma termin, oraz „Do zatwierdzenia” z gotową pracą agentów AI.&lt;/li&gt;&lt;li&gt;Pasek boczny ma papierowe tło stron Skribly i literę w innym kolorze dla każdego projektu.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.7.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.7.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.7.0</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Odpowiesz agentowi kodującemu na stronie jego zadania: znacznik mówi, że czeka, a Twoja wiadomość trafia prosto do jego sesji.&lt;/li&gt;&lt;li&gt;Dziennik sesji pokazuje, kto dodał każdy wpis: osoba czy agent.&lt;/li&gt;&lt;li&gt;Każde zadanie ma plik TASK.md z opisem i komentarzami, na którym agent może pracować.&lt;/li&gt;&lt;li&gt;Strona zadania jest spokojniejsza, a zapis pracy pokazuje koszt każdego modelu i jest czytelny na telefonie.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.6.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.6.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.6.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Członkowie i role w projekcie: decydujesz, kto widzi projekt, kto w nim pracuje i kto nim zarządza.&lt;/li&gt;&lt;li&gt;Wiki w każdym projekcie, z drzewem stron i wcześniejszymi wersjami każdej z nich.&lt;/li&gt;&lt;li&gt;Wykres Gantta się przesuwa: przeciągasz pasek, żeby zmienić daty, i łączysz zadania, które ruszają po zakończeniu innych.&lt;/li&gt;&lt;li&gt;Podprojekty oraz wykresy utworzonych i zamkniętych zadań w przeglądzie projektu.&lt;/li&gt;&lt;li&gt;Miejsce na zapis pracy agenta kodującego przy zadaniu: sesje, tokeny, sprawdzenia i zgody, z miesięcznym limitem na projekt. Agenci zaczną go wysyłać od następnego wydania.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.5.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.5.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.5.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Nowy wygląd: podpisany pasek boczny, który się zwija, jeden górny pasek z wyszukiwarką i przyciskiem „Nowe zadanie”, a na telefonie wysuwane menu.&lt;/li&gt;&lt;li&gt;Nowa strona startowa: Twoje zadania ze zmianą statusu w wierszu, terminy na siedem dni, zadania utworzone i zamknięte w ośmiu tygodniach oraz postęp każdego projektu.&lt;/li&gt;&lt;li&gt;Dane konta, hasło, logowanie dwuetapowe i urządzenia są o jedno kliknięcie dalej, w Skribly ID, a „Wyloguj się” to wyraźny przycisk.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.4.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.4.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.4.0</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Import zadań z pliku CSV: dopasuj kolumny, zobacz, co powstanie, i wczytaj do 2000 wierszy.&lt;/li&gt;&lt;li&gt;Własne pola w projekcie i typie zadania: tekst, liczby, daty, tak lub nie i listy.&lt;/li&gt;&lt;li&gt;Administrator ustala, jaki status może nastąpić po jakim, osobno dla każdego typu zadania.&lt;/li&gt;&lt;li&gt;Zmiana wielu zadań naraz, menu wiersza i zapis listy do CSV.&lt;/li&gt;&lt;li&gt;Historia zadania pokazuje, co zmieniło się w opisie, kto oddał zadanie agentowi i kto je odebrał.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.3.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.3.0</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Wykres Gantta, kalendarz, wersje i plan wydań w każdym projekcie.&lt;/li&gt;&lt;li&gt;Podzadania z datą rozpoczęcia i postępem oraz relacje między zadaniami.&lt;/li&gt;&lt;li&gt;Zapisane widoki listy zadań, grupowane według projektu, typu, statusu, priorytetu lub osoby.&lt;/li&gt;&lt;li&gt;Nowy raport czasu; zapisany czas można poprawić i usunąć.&lt;/li&gt;&lt;li&gt;Skrzynka powiadomień i sesje agentów śledzone na żywo na stronie zadania.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.2.0</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.2.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.2.0</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Skribly Tracker działa pod adresem tracker.skribly.pl, a logowanie idzie przez Skribly ID.&lt;/li&gt;&lt;li&gt;Nowy wygląd wspólny z innymi aplikacjami Skribly: dzienny, nocny i w wysokim kontraście.&lt;/li&gt;&lt;li&gt;Zadanie można oddać agentowi, a jego sesje zostają przy zadaniu.&lt;/li&gt;&lt;li&gt;Podpowiedzi podobnych zadań podczas pisania nowego.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.27</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.1.27</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.1.27</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;README podaje rolę każdego z pięciu autorów.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.20</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.1.20</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.1.20</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Każda strona ma panel dostępności z rozmiarem tekstu, kontrastem, czcionkami i ruchem.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.16</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.1.16</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.1.16</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Interfejs i logo przyjmują nazwę Skribly.&lt;/li&gt;&lt;li&gt;Webhooki wysyłają nagłówki &lt;code&gt;X-Skribly&lt;/code&gt; obok starszych, więc istniejące odbiorniki działają dalej.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.9</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.1.9</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.1.9</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;REST API v1 ma dokumentację z przykładami curl i OpenAPI 3.1.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.8</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.1.8</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.1.8</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Tracker dostaje logo rodziny i błękitny akcent.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.7</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.1.7</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.1.7</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Testy obejmują API, uprawnienia i ścieżki w przeglądarce.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.5</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.1.5</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.1.5</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Tracker działa w Dockerze.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.3</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.1.3</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.1.3</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Interfejs w przeglądarce: pulpit, tablica Kanban, lista i strony zadań.&lt;/li&gt;&lt;li&gt;Demonstracyjny obszar roboczy z poleceniami do tokenów i przykładowych danych.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.2</title>
+      <link>https://skribly.pl/pl/changelog/#tracker-0.1.2</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#tracker-0.1.2</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Pierwsza wersja, na Laravel 12.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

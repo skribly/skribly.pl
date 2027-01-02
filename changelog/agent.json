@@ -1,0 +1,210 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "New releases of Skribly Agent",
+  "home_page_url": "https://skribly.pl/changelog/",
+  "feed_url": "https://skribly.pl/changelog/agent.json",
+  "description": "What changed in each app, rewritten in plain words from the GitHub release notes. Releases with no visible change are left out.",
+  "language": "en",
+  "items": [
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.5.0",
+      "url": "https://skribly.pl/changelog/#agent-1.5.0",
+      "title": "Skribly Agent 1.5.0",
+      "content_html": "<ul><li>Review by a second agent: another agent reads the changes of a chat and answers with at most five remarks, and Fix sends the ones you keep back to the author.</li><li>The chats that Claude Code, Codex and Copilot CLI keep on this computer are in the agent panel. Choose one and go on in the same session. A chat of Claude Code on the web can be added by its link; its answers are read on claude.ai.</li><li>Automatic work for Claude waits when its limit runs low, and says why and until when. What you start by hand does not wait, except the later Claude steps of a pipeline.</li><li>One tidy row under the message field: attach, the model, the permission mode and send. Everything else is in one menu with names, and models have readable names.</li><li>Long sections of Settings are split into tabs.</li><li>Antigravity remembers the conversation in a chat and shows the tools it uses, and the app knows whether you are signed in.</li><li>One task for several agents starts by clicking their cards, each in a worktree of its own, and a chat that ended out of sight is listed in the inbox.</li><li>A branch with unsaved work is no longer called merged.</li></ul>",
+      "date_published": "2027-01-02T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.4.1",
+      "url": "https://skribly.pl/changelog/#agent-1.4.1",
+      "title": "Skribly Agent 1.4.1",
+      "content_html": "<ul><li>Cursor answers in a chat on Windows: a message with several lines reaches it, and it no longer waits for a question about trusting the folder. When an agent is silent for a minute, the chat says what to check.</li><li>Rewind and the copy of a chat moved from large buttons to the … menu of a message, so a second chat no longer opens by mistake.</li><li>Permission modes do what they say. Cursor, Antigravity and Claude Code have Auto, and the menu lists only what an agent has. An open Cursor chat in Accept edits no longer runs commands; switch it to Auto for that.</li><li>Copy and paste in a terminal: on Windows and Linux Ctrl+C copies selected text and still stops a program when nothing is selected. A right click gives copy and paste on every system.</li><li>Developer tools open beside or below the page, with a divider to drag, instead of in a window of their own.</li><li>New session starts as a chat and remembers the mode you pick after that.</li><li>The preview of a session no longer covers the icons of the sidebar, buttons stay inside a narrow pane, and selected text, hovered rows and the active tab are easy to see.</li></ul>",
+      "date_published": "2027-01-01T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.4.0",
+      "url": "https://skribly.pl/changelog/#agent-1.4.0",
+      "title": "Skribly Agent 1.4.0",
+      "content_html": "<ul><li>Install and sign in with one click: click an agent that is missing and the app installs it, with Node.js or Python if its installer needs them, and then opens its sign-in.</li><li>Two more agents: Grok Build, the successor of the Cursor CLI, and Antigravity CLI. Cursor Agent stays. On Windows, Cursor Agent does not take a message with several lines in this version.</li><li>Agent work, a new view: what the agents did on one day, what waits for you, what failed and what finished, with changed files, commits, tokens and a summary to copy.</li><li>Sessions in order: an archive with a search, labels, notes, your own order, bookmarks on answers, and a chat that moves to another project with its messages.</li><li>Send one message to several models at once; each gets a session and a worktree of its own.</li><li>Compare any two commits or two turns, see which worktrees will conflict, and get a warning when two sessions change the same file. One button stops every agent.</li><li>Previews of images and attachments, Mermaid diagrams and LaTeX formulas. In the browser you can find text on a page and pick an element for the chat.</li><li>Many fixes in the sidebar, the New session dialog, the scrollbars and the hints, most of them on Windows.</li></ul>",
+      "date_published": "2027-01-01T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.3.1",
+      "url": "https://skribly.pl/changelog/#agent-1.3.1",
+      "title": "Skribly Agent 1.3.1",
+      "content_html": "<ul><li>Skribly Tracker can be connected: an empty address in the settings of the task trackers means tracker.skribly.pl, and the button for tokens opens the tokens of your profile there. An account you saved earlier keeps its old address, so change it there.</li><li>The spinner in a button can be seen, for example while skills are being installed.</li></ul>",
+      "date_published": "2027-01-01T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.3.0",
+      "url": "https://skribly.pl/changelog/#agent-1.3.0",
+      "title": "Skribly Agent 1.3.0",
+      "content_html": "<ul><li>Know who needs you: the state of Claude Code, Codex, Gemini CLI and Cursor can come from the agent's own hooks, finished sessions can be settled, sessions from different projects can be grouped, and Ctrl+Tab steps through the ones used last.</li><li>A session opens in its own window with its terminal, the changed files and their diffs, and an agent from the Agent Client Protocol registry runs in a pane with its plan, transcript and approvals.</li><li>A better chat: hide the agent's work, find in the chat, open a side chat, queue messages, mention a session, a pull request or a model, and continue an old session as a chat.</li><li>An API key of a known shape that you paste or quote into a chat becomes a chip, and the agent gets it as a variable instead of text. What you type in a terminal is not checked. Private data can be hidden while you share the screen.</li><li>Commit, push and open a pull request in one confirmed step, as a draft if you like, and ask an agent for a review tour of the changes.</li><li>Follow your chats and terminals from a phone on the local network. The view is off by default and off again after every start, and a guest link shows one chat only.</li><li>The usage limits of Claude Code and Codex are in the title bar, and a session can continue after its limit resets.</li><li>Take your plugins with you as a profile, or change the Agent itself in a separate development build. Plugin code runs in a sandbox on macOS, and on Linux with bubblewrap; Windows has no such sandbox yet and asks first. Plugins can no longer install npm packages.</li><li>Security fixes: a cloned repository can no longer lead the app outside the project through symbolic links, and on Windows a prompt can no longer run as a command of cmd.exe.</li></ul>",
+      "date_published": "2026-12-27T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.2.0",
+      "url": "https://skribly.pl/changelog/#agent-1.2.0",
+      "title": "Skribly Agent 1.2.0",
+      "content_html": "<ul><li>Build an extension by describing it: in Extend the agent, write a wish, pick Claude Code or Codex, check the time limit and the budget, and your own agent builds the plugin in its folder under the app's guard.</li><li>The agent asks you before it runs the plugin's own code or installs a package; a pane beside its terminal shows the time left, the session cost and the saved steps, and the app stops the agent at the time limit or the budget.</li><li>Each finished step is saved in the plugin's history and the review page opens at the end; nothing is enabled automatically. Change this extension runs the same flow with a follow-up wish.</li><li>Plugins survive app updates: a plugin built for another plugin API version is switched off with the reason and your agent can update it, a built-in item wins over a plugin's with the same id, and permissions, history and enabled plugins stay.</li><li>Install with one command, with Homebrew or with Scoop, with no first-run warning.</li></ul>",
+      "date_published": "2026-12-05T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.1.0",
+      "url": "https://skribly.pl/changelog/#agent-1.1.0",
+      "title": "Skribly Agent 1.1.0",
+      "content_html": "<ul><li>Skribly Agent is public: the source is on GitHub under the MIT licence, the installers for macOS, Windows and Linux are on agent.skribly.pl, and the app updates itself with no token.</li><li>Plugins with their own code, each reviewed before it runs, with permissions you tick one by one, a history with restore and a sandbox.</li><li>Prompt suggestions while you type, the skills of the open project with a switch per project, and one \"Waiting for you\" list for agents and tasks.</li><li>If you have 1.0.x, install 1.1.0 once by hand; later versions arrive by themselves.</li></ul>",
+      "date_published": "2026-12-05T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.0.37",
+      "url": "https://skribly.pl/changelog/#agent-1.0.37",
+      "title": "Skribly Agent 1.0.37",
+      "content_html": "<ul><li>A panel on the right with session tools, and cloning a repository from a link.</li></ul>",
+      "date_published": "2026-11-06T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.0.36",
+      "url": "https://skribly.pl/changelog/#agent-1.0.36",
+      "title": "Skribly Agent 1.0.36",
+      "content_html": "<ul><li>Chats come back after a restart.</li></ul>",
+      "date_published": "2026-11-06T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.0.35",
+      "url": "https://skribly.pl/changelog/#agent-1.0.35",
+      "title": "Skribly Agent 1.0.35",
+      "content_html": "<ul><li>A live overview of every agent, a peek into a session and a jump to the agents that wait for you.</li></ul>",
+      "date_published": "2026-11-06T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.0.33",
+      "url": "https://skribly.pl/changelog/#agent-1.0.33",
+      "title": "Skribly Agent 1.0.33",
+      "content_html": "<ul><li>The tray icons ship with packaged builds.</li></ul>",
+      "date_published": "2026-11-06T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.0.32",
+      "url": "https://skribly.pl/changelog/#agent-1.0.32",
+      "title": "Skribly Agent 1.0.32",
+      "content_html": "<ul><li>New Accessibility section in Settings: interface text size, high contrast, reduced motion, underlined links, a strong focus indicator and a reset.</li></ul>",
+      "date_published": "2026-11-06T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.0.30",
+      "url": "https://skribly.pl/changelog/#agent-1.0.30",
+      "title": "Skribly Agent 1.0.30",
+      "content_html": "<ul><li>The app takes the name Skribly Agent. Existing installs keep their settings, tokens, sessions and sign-ins.</li><li>All interface text is updated in Polish and English.</li></ul>",
+      "date_published": "2026-11-05T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.0.27",
+      "url": "https://skribly.pl/changelog/#agent-1.0.27",
+      "title": "Skribly Agent 1.0.27",
+      "content_html": "<ul><li>Skribly Tracker becomes the default tracker.</li></ul>",
+      "date_published": "2026-10-29T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.0.26",
+      "url": "https://skribly.pl/changelog/#agent-1.0.26",
+      "title": "Skribly Agent 1.0.26",
+      "content_html": "<ul><li>New tray and window icons with the app's own accent colour.</li></ul>",
+      "date_published": "2026-10-29T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.0.23",
+      "url": "https://skribly.pl/changelog/#agent-1.0.23",
+      "title": "Skribly Agent 1.0.23",
+      "content_html": "<ul><li>The interface can be translated into any language, online, and stays available offline.</li><li>Sign in to GitHub, GitLab, Bitbucket, Gitea or Azure DevOps to see real commit activity.</li><li>Pipeline nodes can be resized and expanded.</li><li>Installs show a progress bar, the elapsed time and the latest output line.</li></ul>",
+      "date_published": "2026-10-29T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.0.19",
+      "url": "https://skribly.pl/changelog/#agent-1.0.19",
+      "title": "Skribly Agent 1.0.19",
+      "content_html": "<ul><li>Docker monitoring, one-click installs, Cursor and GitHub pull request integration, and onboarding.</li><li>The Code side panel can be resized.</li></ul>",
+      "date_published": "2026-10-29T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.0.15",
+      "url": "https://skribly.pl/changelog/#agent-1.0.15",
+      "title": "Skribly Agent 1.0.15",
+      "content_html": "<ul><li>Unsigned macOS builds update in place.</li></ul>",
+      "date_published": "2026-10-29T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.0.7",
+      "url": "https://skribly.pl/changelog/#agent-1.0.7",
+      "title": "Skribly Agent 1.0.7",
+      "content_html": "<ul><li>The packaged app starts correctly.</li><li>Claude Code first-run menus are detected as waiting for a decision.</li></ul>",
+      "date_published": "2026-10-29T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#agent-1.0.4",
+      "url": "https://skribly.pl/changelog/#agent-1.0.4",
+      "title": "Skribly Agent 1.0.4",
+      "content_html": "<ul><li>First release: dashboard, agents, tasks, code and git, pipelines, skills and audits.</li><li>Workspaces, tabs and split panes with agent states read from the screen.</li><li>Session restore, a control API, and a command line with MCP.</li><li>Tracker tasks managed from the app: comments, status, assignment, creation, time logging and search.</li><li>A browser with per-agent profiles, Claude plugins and MCP servers.</li><li>Custom agents, SSH machines, worktrees, appearance settings and help.</li></ul>",
+      "date_published": "2026-10-29T00:00:00.000Z",
+      "tags": [
+        "Skribly Agent"
+      ]
+    }
+  ]
+}

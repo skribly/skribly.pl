@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>New releases of Skribly Hub</title>
+    <link>https://skribly.pl/changelog/</link>
+    <description>What changed in each app, rewritten in plain words from the GitHub release notes. Releases with no visible change are left out.</description>
+    <language>en</language>
+    <atom:link href="https://skribly.pl/changelog/hub.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Skribly Hub 0.5.0</title>
+      <link>https://skribly.pl/changelog/#hub-0.5.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#hub-0.5.0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;The start page shows your organisation at a glance: people, activity by day, the latest changes, your account and your apps.&lt;/li&gt;&lt;li&gt;When the Today page waits for a second sign-in step, it says so once and leads to the place where you turn it on.&lt;/li&gt;&lt;li&gt;The audit page searches by person, app, action and day, and downloads the matching entries as CSV.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Hub 0.4.0</title>
+      <link>https://skribly.pl/changelog/#hub-0.4.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#hub-0.4.0</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;A new page, Today: a grid of widgets from your apps that you add, move, resize and set by pointer, by keyboard or from a menu.&lt;/li&gt;&lt;li&gt;The first widgets come from the Tracker: your open issues, what is due this week and the agent sessions of today.&lt;/li&gt;&lt;li&gt;Everybody keeps a layout of their own, and an owner or administrator sets the one new people start with.&lt;/li&gt;&lt;li&gt;The activity chart is readable on a phone.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Hub 0.3.0</title>
+      <link>https://skribly.pl/changelog/#hub-0.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#hub-0.3.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;A start page for everyone: your apps and their state, the people and roles of the organisation and, for administrators, its activity by day.&lt;/li&gt;&lt;li&gt;The same frame as the Tracker: a sidebar, one top bar with search and a switcher between apps.&lt;/li&gt;&lt;li&gt;Links to your account, password, two-step sign-in and devices in Skribly ID, and a clear &quot;Sign out&quot; button.&lt;/li&gt;&lt;li&gt;An access token past its date is shown as expired.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Hub 0.2.0</title>
+      <link>https://skribly.pl/changelog/#hub-0.2.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#hub-0.2.0</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;The tools of Hub reach agents through the Skribly MCP gateway, with the rights of the person who signed in.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Hub 0.1.0</title>
+      <link>https://skribly.pl/changelog/#hub-0.1.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#hub-0.1.0</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;Skribly Hub is live at hub.skribly.pl: products, repositories and domains of an organisation in one place.&lt;/li&gt;&lt;li&gt;An organisation page with invitations, and settings whose language follows you to the other apps.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

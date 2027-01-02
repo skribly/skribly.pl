@@ -1,0 +1,60 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Nowe wydania: Skribly Hub",
+  "home_page_url": "https://skribly.pl/pl/changelog/",
+  "feed_url": "https://skribly.pl/pl/changelog/hub.json",
+  "description": "Co zmieniło się w każdej aplikacji, opisane prostymi słowami na podstawie notatek wydań z GitHuba. Wydania bez widocznych zmian pomijamy.",
+  "language": "pl",
+  "items": [
+    {
+      "id": "https://skribly.pl/pl/changelog/#hub-0.5.0",
+      "url": "https://skribly.pl/pl/changelog/#hub-0.5.0",
+      "title": "Skribly Hub 0.5.0",
+      "content_html": "<ul><li>Strona startowa pokazuje organizację jednym spojrzeniem: ludzi, aktywność w kolejnych dniach, ostatnie zmiany, Twoje konto i aplikacje.</li><li>Gdy strona „Dziś” czeka na drugi krok logowania, mówi o tym raz i prowadzi do miejsca, w którym go włączysz.</li><li>Strona audytu szuka po osobie, aplikacji, akcji i dniu, a pasujące wpisy pobiera jako CSV.</li></ul>",
+      "date_published": "2026-12-31T00:00:00.000Z",
+      "tags": [
+        "Skribly Hub"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#hub-0.4.0",
+      "url": "https://skribly.pl/pl/changelog/#hub-0.4.0",
+      "title": "Skribly Hub 0.4.0",
+      "content_html": "<ul><li>Nowa strona „Dziś”: siatka widżetów z Twoich aplikacji, które dodajesz, przesuwasz, powiększasz i ustawiasz myszą, klawiaturą albo z menu.</li><li>Pierwsze widżety daje Tracker: Twoje otwarte zadania, terminy w tym tygodniu i dzisiejsze sesje agentów.</li><li>Każda osoba ma własny układ, a właściciel lub administrator ustawia ten, od którego zaczynają nowe osoby.</li><li>Wykres aktywności jest czytelny na telefonie.</li></ul>",
+      "date_published": "2026-12-26T00:00:00.000Z",
+      "tags": [
+        "Skribly Hub"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#hub-0.3.0",
+      "url": "https://skribly.pl/pl/changelog/#hub-0.3.0",
+      "title": "Skribly Hub 0.3.0",
+      "content_html": "<ul><li>Strona startowa dla każdego: Twoje aplikacje i ich stan, ludzie i role w organizacji, a dla administratorów także aktywność według dni.</li><li>Ta sama rama co w Trackerze: pasek boczny, jeden górny pasek z wyszukiwarką i przełącznik aplikacji.</li><li>Przejścia do danych konta, hasła, logowania dwuetapowego i urządzeń w Skribly ID oraz wyraźny przycisk „Wyloguj się”.</li><li>Token dostępu po terminie jest oznaczony jako wygasły.</li></ul>",
+      "date_published": "2026-12-25T00:00:00.000Z",
+      "tags": [
+        "Skribly Hub"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#hub-0.2.0",
+      "url": "https://skribly.pl/pl/changelog/#hub-0.2.0",
+      "title": "Skribly Hub 0.2.0",
+      "content_html": "<ul><li>Narzędzia Huba są dostępne dla agentów przez bramkę Skribly MCP, z uprawnieniami zalogowanej osoby.</li></ul>",
+      "date_published": "2026-12-23T00:00:00.000Z",
+      "tags": [
+        "Skribly Hub"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#hub-0.1.0",
+      "url": "https://skribly.pl/pl/changelog/#hub-0.1.0",
+      "title": "Skribly Hub 0.1.0",
+      "content_html": "<ul><li>Skribly Hub działa pod adresem hub.skribly.pl: produkty, repozytoria i domeny organizacji w jednym miejscu.</li><li>Strona organizacji z zaproszeniami i ustawienia, których język przechodzi do innych aplikacji.</li></ul>",
+      "date_published": "2026-12-12T00:00:00.000Z",
+      "tags": [
+        "Skribly Hub"
+      ]
+    }
+  ]
+}

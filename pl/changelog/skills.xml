@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nowe wydania: agent-skills</title>
+    <link>https://skribly.pl/pl/changelog/</link>
+    <description>Co zmieniło się w każdej aplikacji, opisane prostymi słowami na podstawie notatek wydań z GitHuba. Wydania bez widocznych zmian pomijamy.</description>
+    <language>pl</language>
+    <atom:link href="https://skribly.pl/pl/changelog/skills.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>agent-skills 0.7.0</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.7.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.7.0</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;Pięć nowych skilli: &lt;code&gt;api-design&lt;/code&gt;, &lt;code&gt;data-modeling&lt;/code&gt;, &lt;code&gt;observability&lt;/code&gt;, &lt;code&gt;incident&lt;/code&gt; i &lt;code&gt;prompt-evals&lt;/code&gt;. Katalog ma ich 65.&lt;/li&gt;&lt;li&gt;Piętnaście skilli jest głębszych: mają tabele decyzji, pełne przykłady i skrypty, które znajdują niestabilne testy, słabe testy i kod zmieniany zbyt często.&lt;/li&gt;&lt;li&gt;&lt;code&gt;wcag-audit&lt;/code&gt; sam sprawdza wielkość celów i widoczny fokus, obok axe-core.&lt;/li&gt;&lt;li&gt;Opcja z literówką jest odrzucana, zanim coś zostanie zapisane, więc pomyłka w &lt;code&gt;--dry-run&lt;/code&gt; niczego już nie zainstaluje.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.6.0</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.6.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.6.0</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;Opcjonalny zapis pracy: za Twoją zgodą hook pokazuje w zadaniu Skribly Trackera, ile tokenów zużył Claude Code lub Codex, a dla Claude Code także które sprawdzenia przeszły. Domyślnie jest wyłączony i nie wysyła poleceń, odpowiedzi ani plików.&lt;/li&gt;&lt;li&gt;&lt;code&gt;agent-skills mcp&lt;/code&gt; uruchamia lokalny serwer tylko do odczytu, dzięki któremu agent przeszuka katalog skilli.&lt;/li&gt;&lt;li&gt;Strażnik dla każdego agenta odrzuca push prosto na &lt;code&gt;main&lt;/code&gt;, force push i sekret w śledzonym pliku.&lt;/li&gt;&lt;li&gt;Strażnicy Codexa działają też z podfolderu, a długie teksty z trackera i strony czytają się od razu, a nie sekundami.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.5.0</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.5.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.5.0</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;&lt;code&gt;prove-tests&lt;/code&gt; pokazuje, czy test nie przechodzi bez Twojej zmiany, więc zielony wynik coś znaczy.&lt;/li&gt;&lt;li&gt;&lt;code&gt;vet-dependency&lt;/code&gt; sprawdza pakiet, zanim agent go zainstaluje: wiek, pobrania i znane luki.&lt;/li&gt;&lt;li&gt;&lt;code&gt;agent-config-audit&lt;/code&gt; i &lt;code&gt;agent-skills audit&lt;/code&gt; sprawdzają ustawienia agentów w repozytorium i każdy zainstalowany skill.&lt;/li&gt;&lt;li&gt;Strażnicy odrzucają więcej groźnych poleceń i działają w folderach ze spacją w nazwie.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.4.0</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.4.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.4.0</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;agent-skills jest publiczne: zainstalujesz je jednym poleceniem npx, bez klonowania, konta i pakietu npm, albo jako wtyczkę Claude Code, Codexa lub Gemini CLI.&lt;/li&gt;&lt;li&gt;&lt;code&gt;agent-skills update&lt;/code&gt; przenosi klon na najnowsze wydanie i odświeża każdą instalację.&lt;/li&gt;&lt;li&gt;Osiemnaście nowych skilli, razem 57, i 15 agentów zamiast 7: dochodzą Antigravity CLI, Kiro, Junie, Augment, Cline, Continue, Trae i Zed.&lt;/li&gt;&lt;li&gt;&lt;code&gt;agent-skills init&lt;/code&gt; przygotowuje projekt ze skillami pasującymi do jego stosu, a strażnicy pytają Cię, zanim agent usunie pliki albo osłabi test.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.3.0</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.3.0</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;Każdy skill trzyma się wspólnego formatu Agent Skills, z licencją i wymaganiami, sprawdzanego oficjalnym walidatorem.&lt;/li&gt;&lt;li&gt;Każdy agent widzi każdy skill raz, a Windsurf instaluje się jako Devin Desktop.&lt;/li&gt;&lt;li&gt;Skille nie uruchamiają programów z folderu projektu, więc są bezpieczniejsze na Windowsie.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.2.5</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.2.5</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.2.5</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;Identyfikator trackera to teraz &lt;code&gt;skribly&lt;/code&gt;. Starsze nazwy i dane logowania działają dalej.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.2.2</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.2.2</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.2.2</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;Umiejętność &lt;code&gt;task&lt;/code&gt; potrafi czytać Skribly Tracker.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.2.0</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.2.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.2.0</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;13 nowych umiejętności, razem 27: wydajność, testy backendu, API, end-to-end i obciążeniowe, migracje, Docker, CI, aktualizacje, refaktoryzacja, tłumaczenia i opisy wydań.&lt;/li&gt;&lt;li&gt;Nowe skrypty skracają wyjście narzędzi dla modelu.&lt;/li&gt;&lt;li&gt;Nowe poradniki o pierwszych krokach, umiejętnościach, trackerach, oszczędzaniu tokenów i hooku commitów.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>agent-skills 0.1.0</title>
+      <link>https://skribly.pl/pl/changelog/#skills-0.1.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#skills-0.1.0</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>agent-skills</category>
+      <description>&lt;ul&gt;&lt;li&gt;Pierwsze wydanie: 14 umiejętności i instalator w wierszu poleceń dla siedmiu agentów.&lt;/li&gt;&lt;li&gt;Obsługa trackerów Redmine, Jira, GitHub, GitLab i Linear, domyślnie tylko do odczytu.&lt;/li&gt;&lt;li&gt;Hook &lt;code&gt;commit-msg&lt;/code&gt;, który usuwa dopiski o współautorstwie AI.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

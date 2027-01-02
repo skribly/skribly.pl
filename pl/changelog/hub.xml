@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nowe wydania: Skribly Hub</title>
+    <link>https://skribly.pl/pl/changelog/</link>
+    <description>Co zmieniło się w każdej aplikacji, opisane prostymi słowami na podstawie notatek wydań z GitHuba. Wydania bez widocznych zmian pomijamy.</description>
+    <language>pl</language>
+    <atom:link href="https://skribly.pl/pl/changelog/hub.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Skribly Hub 0.5.0</title>
+      <link>https://skribly.pl/pl/changelog/#hub-0.5.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#hub-0.5.0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;Strona startowa pokazuje organizację jednym spojrzeniem: ludzi, aktywność w kolejnych dniach, ostatnie zmiany, Twoje konto i aplikacje.&lt;/li&gt;&lt;li&gt;Gdy strona „Dziś” czeka na drugi krok logowania, mówi o tym raz i prowadzi do miejsca, w którym go włączysz.&lt;/li&gt;&lt;li&gt;Strona audytu szuka po osobie, aplikacji, akcji i dniu, a pasujące wpisy pobiera jako CSV.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Hub 0.4.0</title>
+      <link>https://skribly.pl/pl/changelog/#hub-0.4.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#hub-0.4.0</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;Nowa strona „Dziś”: siatka widżetów z Twoich aplikacji, które dodajesz, przesuwasz, powiększasz i ustawiasz myszą, klawiaturą albo z menu.&lt;/li&gt;&lt;li&gt;Pierwsze widżety daje Tracker: Twoje otwarte zadania, terminy w tym tygodniu i dzisiejsze sesje agentów.&lt;/li&gt;&lt;li&gt;Każda osoba ma własny układ, a właściciel lub administrator ustawia ten, od którego zaczynają nowe osoby.&lt;/li&gt;&lt;li&gt;Wykres aktywności jest czytelny na telefonie.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Hub 0.3.0</title>
+      <link>https://skribly.pl/pl/changelog/#hub-0.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#hub-0.3.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;Strona startowa dla każdego: Twoje aplikacje i ich stan, ludzie i role w organizacji, a dla administratorów także aktywność według dni.&lt;/li&gt;&lt;li&gt;Ta sama rama co w Trackerze: pasek boczny, jeden górny pasek z wyszukiwarką i przełącznik aplikacji.&lt;/li&gt;&lt;li&gt;Przejścia do danych konta, hasła, logowania dwuetapowego i urządzeń w Skribly ID oraz wyraźny przycisk „Wyloguj się”.&lt;/li&gt;&lt;li&gt;Token dostępu po terminie jest oznaczony jako wygasły.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Hub 0.2.0</title>
+      <link>https://skribly.pl/pl/changelog/#hub-0.2.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#hub-0.2.0</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;Narzędzia Huba są dostępne dla agentów przez bramkę Skribly MCP, z uprawnieniami zalogowanej osoby.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Hub 0.1.0</title>
+      <link>https://skribly.pl/pl/changelog/#hub-0.1.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#hub-0.1.0</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Hub</category>
+      <description>&lt;ul&gt;&lt;li&gt;Skribly Hub działa pod adresem hub.skribly.pl: produkty, repozytoria i domeny organizacji w jednym miejscu.&lt;/li&gt;&lt;li&gt;Strona organizacji z zaproszeniami i ustawienia, których język przechodzi do innych aplikacji.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

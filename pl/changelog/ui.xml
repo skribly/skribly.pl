@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nowe wydania: Skribly UI</title>
+    <link>https://skribly.pl/pl/changelog/</link>
+    <description>Co zmieniło się w każdej aplikacji, opisane prostymi słowami na podstawie notatek wydań z GitHuba. Wydania bez widocznych zmian pomijamy.</description>
+    <language>pl</language>
+    <atom:link href="https://skribly.pl/pl/changelog/ui.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Skribly UI 0.3.1</title>
+      <link>https://skribly.pl/pl/changelog/#ui-0.3.1</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#ui-0.3.1</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly UI</category>
+      <description>&lt;ul&gt;&lt;li&gt;Podgląd zdjęć powiększa jednym kliknięciem, a strzałki wróciły na obie krawędzie.&lt;/li&gt;&lt;li&gt;Menu i okienka w podglądach widać w całości.&lt;/li&gt;&lt;li&gt;Każda strona Skribly stoi na kolorze swojego znaku, w dzień i w nocy, z ruchomym nagłówkiem, który można zatrzymać.&lt;/li&gt;&lt;li&gt;Przewodnik po aplikacji trzyma swoje okno na ekranie.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly UI 0.3.0</title>
+      <link>https://skribly.pl/pl/changelog/#ui-0.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#ui-0.3.0</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly UI</category>
+      <description>&lt;ul&gt;&lt;li&gt;Tabele wybierają układ na telefonie: przewijanie, karty albo najważniejsze kolumny.&lt;/li&gt;&lt;li&gt;Edytor tekstu, jeden wspólny pasek boczny i rama strony, która korzysta z szerokich ekranów.&lt;/li&gt;&lt;li&gt;Nowe elementy stron: przycisk wsparcia, pasy na całą szerokość i znaki aplikacji.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly UI 0.1.0</title>
+      <link>https://skribly.pl/pl/changelog/#ui-0.1.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#ui-0.1.0</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly UI</category>
+      <description>&lt;ul&gt;&lt;li&gt;Pierwsza oznaczona wersja zestawu interfejsu: komponenty, ikony i motywy wspólne dla wszystkich aplikacji i stron Skribly.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

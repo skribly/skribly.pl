@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nowe wydania: Skribly ID</title>
+    <link>https://skribly.pl/pl/changelog/</link>
+    <description>Co zmieniło się w każdej aplikacji, opisane prostymi słowami na podstawie notatek wydań z GitHuba. Wydania bez widocznych zmian pomijamy.</description>
+    <language>pl</language>
+    <atom:link href="https://skribly.pl/pl/changelog/id.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Skribly ID 0.3.2</title>
+      <link>https://skribly.pl/pl/changelog/#id-0.3.2</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#id-0.3.2</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Zdjęciem konta może być dowolne zdjęcie, także prosto z telefonu. Przeglądarka przycina je i zmniejsza przed wysłaniem.&lt;/li&gt;&lt;li&gt;Zapisane zdjęcie widać na stronie konta i w innych aplikacjach Skribly.&lt;/li&gt;&lt;li&gt;Gdy coś na stronie konta się nie uda, strona mówi o tym w Twoim języku i wczytuje się ponownie.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.3.1</title>
+      <link>https://skribly.pl/pl/changelog/#id-0.3.1</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#id-0.3.1</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Zmiana hasła, reset i wylogowanie na wszystkich innych urządzeniach kończą teraz także logowania, które właśnie trwały.&lt;/li&gt;&lt;li&gt;Drugi krok logowania należy do tego jednego sprawdzenia hasła, od którego się zaczął.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.3.0</title>
+      <link>https://skribly.pl/pl/changelog/#id-0.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#id-0.3.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Zmiana hasła na stronie konta: podajesz obecne hasło, a gdy konto ma logowanie dwuetapowe, także drugi krok.&lt;/li&gt;&lt;li&gt;„Wyloguj na wszystkich innych urządzeniach” kończy jednym krokiem wszystkie inne sesje i dostęp nadany aplikacjom.&lt;/li&gt;&lt;li&gt;Bezpieczniejsze logowanie: logowanie rozpoczęte przed zmianą hasła już nie przejdzie, a stare linki do resetu przestają działać.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.2.0</title>
+      <link>https://skribly.pl/pl/changelog/#id-0.2.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#id-0.2.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Strona konta ma czytelne sekcje: listę zabezpieczeń, profil, hasło, logowanie dwuetapowe, klucze dostępu, urządzenia, organizacje i aplikacje z dostępem.&lt;/li&gt;&lt;li&gt;„Wyloguj się” to widoczny przycisk na każdej stronie i przy każdej szerokości.&lt;/li&gt;&lt;li&gt;Inne aplikacje otwierają właściwą sekcję konta i pozwalają wrócić.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.1.1</title>
+      <link>https://skribly.pl/pl/changelog/#id-0.1.1</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#id-0.1.1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Czytelniejsze strony błędów i wiadomości oraz poprawki w odczycie organizacji.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly ID 0.1.0</title>
+      <link>https://skribly.pl/pl/changelog/#id-0.1.0</link>
+      <guid isPermaLink="true">https://skribly.pl/pl/changelog/#id-0.1.0</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly ID</category>
+      <description>&lt;ul&gt;&lt;li&gt;Skribly ID działa pod adresem id.skribly.pl: jedno konto do wszystkich aplikacji Skribly.&lt;/li&gt;&lt;li&gt;Klucze dostępu i logowanie dwuskładnikowe, lista sesji i ekran zgody, który nazywa każde uprawnienie aplikacji.&lt;/li&gt;&lt;li&gt;Organizacje z zaproszeniami, po polsku i po angielsku.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

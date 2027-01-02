@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>New releases of Skribly Tracker</title>
+    <link>https://skribly.pl/changelog/</link>
+    <description>What changed in each app, rewritten in plain words from the GitHub release notes. Releases with no visible change are left out.</description>
+    <language>en</language>
+    <atom:link href="https://skribly.pl/changelog/tracker.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Skribly Tracker 0.10.0</title>
+      <link>https://skribly.pl/changelog/#tracker-0.10.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.10.0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;The issue list gives the title the room, with its labels at the end; the type and the priority are icons, and the active filters are chips you take off one by one.&lt;/li&gt;&lt;li&gt;New issue stands once, in the top bar, and starts in the project you are in, and the columns of the board share the width of the screen.&lt;/li&gt;&lt;li&gt;The page of an issue shows the facts that have a value first, and its forms open from buttons.&lt;/li&gt;&lt;li&gt;The time report starts with the timer and Log time, so you can log hours without opening an issue first.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.9.0</title>
+      <link>https://skribly.pl/changelog/#tracker-0.9.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.9.0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;AI Agents is the page where you run your agents: what waits for your answer comes first, then the sessions that work, the work to approve and what ended today.&lt;/li&gt;&lt;li&gt;A strip shows the sessions and the reported cost of the month, and how near each project is to its limit.&lt;/li&gt;&lt;li&gt;Before the first session the page guides you in three steps, with commands to copy for Claude Code, Codex and Skribly Agent.&lt;/li&gt;&lt;li&gt;The secrets of webhooks are stored encrypted, and API tokens rest when their owner has not signed in for 30 days.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.8.0</title>
+      <link>https://skribly.pl/changelog/#tracker-0.8.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.8.0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;A calendar: issues with a due date beside the events of your Google, Outlook or iCloud calendar, by month, week or agenda. You connect it with its private iCal address, and only you see the events.&lt;/li&gt;&lt;li&gt;One press makes an issue of an event. A rule, off at first, does it for entries that begin with a word you choose.&lt;/li&gt;&lt;li&gt;Two pages for a phone: Today and tomorrow, with a tick for what is due, and To approve, for the finished work of AI agents.&lt;/li&gt;&lt;li&gt;The sidebar has the paper ground of the Skribly sites and a letter in its own colour for each project.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.7.0</title>
+      <link>https://skribly.pl/changelog/#tracker-0.7.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.7.0</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Answer a coding agent from the page of its issue: a flag shows that it waits, and your message goes straight to its session.&lt;/li&gt;&lt;li&gt;The log of a session names who wrote each entry, a person or an agent.&lt;/li&gt;&lt;li&gt;Every issue has a task file, a TASK.md with the description and comments that an agent can work from.&lt;/li&gt;&lt;li&gt;The issue page is calmer, and the work record shows the cost of each model and reads well on a phone.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.6.0</title>
+      <link>https://skribly.pl/changelog/#tracker-0.6.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.6.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Members and roles per project: decide who sees a project, who works in it and who runs it.&lt;/li&gt;&lt;li&gt;A wiki for every project, with a tree of pages and the earlier versions of each one.&lt;/li&gt;&lt;li&gt;The Gantt chart moves: drag a bar to change its dates, and set issues that start when another one ends.&lt;/li&gt;&lt;li&gt;Subprojects, and charts of created and closed issues on the overview of a project.&lt;/li&gt;&lt;li&gt;A place for the work record of a coding agent on an issue: sessions, tokens, checks and approvals, with a monthly limit per project. Agents will send it from their next release.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.5.0</title>
+      <link>https://skribly.pl/changelog/#tracker-0.5.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.5.0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;A new look: a labelled sidebar that folds, one top bar with search and &quot;New issue&quot;, and a drawer on a phone.&lt;/li&gt;&lt;li&gt;A new start page: your issues with the status changed in the row, what is due in seven days, issues created and closed in eight weeks and the progress of each project.&lt;/li&gt;&lt;li&gt;Your account, password, two-step sign-in and devices are one click away in Skribly ID, and &quot;Sign out&quot; is a clear button.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.4.0</title>
+      <link>https://skribly.pl/changelog/#tracker-0.4.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.4.0</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Import issues from a CSV file: match the columns, see what will be created and import up to 2,000 rows.&lt;/li&gt;&lt;li&gt;Custom fields per project and issue type: text, numbers, dates, yes or no and lists.&lt;/li&gt;&lt;li&gt;An administrator says which status may follow which, for each issue type.&lt;/li&gt;&lt;li&gt;Change many issues at once, use the menu of a row and save the list as CSV.&lt;/li&gt;&lt;li&gt;The history of an issue shows what changed in its description, who gave it to an agent and who took it back.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.3.0</title>
+      <link>https://skribly.pl/changelog/#tracker-0.3.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.3.0</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Gantt chart, calendar, versions and a roadmap for every project.&lt;/li&gt;&lt;li&gt;Subtasks with start dates and progress, and relations between issues.&lt;/li&gt;&lt;li&gt;Saved views of the issue list, grouped by project, type, status, priority or person.&lt;/li&gt;&lt;li&gt;A new time report; logged time can be corrected and deleted.&lt;/li&gt;&lt;li&gt;An inbox, and agent sessions followed live on the page of the issue.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.2.0</title>
+      <link>https://skribly.pl/changelog/#tracker-0.2.0</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.2.0</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Skribly Tracker is live at tracker.skribly.pl and signs in through Skribly ID.&lt;/li&gt;&lt;li&gt;A new look shared with the other Skribly apps, by day, by night and in high contrast.&lt;/li&gt;&lt;li&gt;An issue can be given to an agent, and its sessions are kept with the issue.&lt;/li&gt;&lt;li&gt;Hints about similar issues while you write a new one.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.27</title>
+      <link>https://skribly.pl/changelog/#tracker-0.1.27</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.1.27</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;The README names the role of each of the five authors.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.20</title>
+      <link>https://skribly.pl/changelog/#tracker-0.1.20</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.1.20</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Every page gets an accessibility panel for text size, contrast, fonts and motion.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.16</title>
+      <link>https://skribly.pl/changelog/#tracker-0.1.16</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.1.16</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;The interface and logos take the Skribly name.&lt;/li&gt;&lt;li&gt;Webhooks send &lt;code&gt;X-Skribly&lt;/code&gt; headers next to the older ones, so existing receivers keep working.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.9</title>
+      <link>https://skribly.pl/changelog/#tracker-0.1.9</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.1.9</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;REST API v1 is documented with curl examples and OpenAPI 3.1.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.8</title>
+      <link>https://skribly.pl/changelog/#tracker-0.1.8</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.1.8</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;The tracker gets the family logo and a sky-blue accent.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.7</title>
+      <link>https://skribly.pl/changelog/#tracker-0.1.7</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.1.7</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Tests cover the API, permissions and browser flows.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.5</title>
+      <link>https://skribly.pl/changelog/#tracker-0.1.5</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.1.5</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;The tracker runs in Docker.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.3</title>
+      <link>https://skribly.pl/changelog/#tracker-0.1.3</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.1.3</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;Browser interface: dashboard, Kanban board, list and issue pages.&lt;/li&gt;&lt;li&gt;A demo workspace, with commands for tokens and sample data.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Skribly Tracker 0.1.2</title>
+      <link>https://skribly.pl/changelog/#tracker-0.1.2</link>
+      <guid isPermaLink="true">https://skribly.pl/changelog/#tracker-0.1.2</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Skribly Tracker</category>
+      <description>&lt;ul&gt;&lt;li&gt;First version, on Laravel 12.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

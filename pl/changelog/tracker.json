@@ -1,0 +1,190 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Nowe wydania: Skribly Tracker",
+  "home_page_url": "https://skribly.pl/pl/changelog/",
+  "feed_url": "https://skribly.pl/pl/changelog/tracker.json",
+  "description": "Co zmieniło się w każdej aplikacji, opisane prostymi słowami na podstawie notatek wydań z GitHuba. Wydania bez widocznych zmian pomijamy.",
+  "language": "pl",
+  "items": [
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.10.0",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.10.0",
+      "title": "Skribly Tracker 0.10.0",
+      "content_html": "<ul><li>Na liście zadań najwięcej miejsca ma tytuł, a etykiety stoją na jego końcu; typ i priorytet to ikony, a włączone filtry można zdejmować pojedynczo.</li><li>Przycisk nowego zadania jest jeden, w górnym pasku, i zaczyna od projektu, w którym jesteś, a kolumny tablicy dzielą między siebie szerokość ekranu.</li><li>Strona zadania pokazuje najpierw to, co jest uzupełnione, a formularze otwierają się z przycisków.</li><li>Raport czasu zaczyna się od stopera i przycisku „Zarejestruj czas”, więc godziny wpiszesz bez otwierania zadania.</li></ul>",
+      "date_published": "2026-12-31T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.9.0",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.9.0",
+      "title": "Skribly Tracker 0.9.0",
+      "content_html": "<ul><li>„Agenci AI” to teraz strona, z której prowadzisz swoich agentów: najpierw to, co czeka na Twoją odpowiedź, potem trwające sesje, praca do zatwierdzenia i to, co skończyło się dziś.</li><li>Pasek u góry pokazuje sesje i zgłoszony koszt miesiąca oraz to, jak blisko limitu jest każdy projekt.</li><li>Przed pierwszą sesją strona prowadzi przez trzy kroki, z poleceniami do skopiowania dla Claude Code, Codeksa i Skribly Agenta.</li><li>Sekrety webhooków są zapisane w postaci zaszyfrowanej, a tokeny API usypiają, gdy ich właściciel nie loguje się przez 30 dni.</li></ul>",
+      "date_published": "2026-12-31T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.8.0",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.8.0",
+      "title": "Skribly Tracker 0.8.0",
+      "content_html": "<ul><li>Kalendarz: zadania z terminem obok wydarzeń z Twojego kalendarza Google, Outlook lub iCloud, w widoku miesiąca, tygodnia albo listy. Podłączasz go prywatnym adresem iCal, a wydarzenia widzisz tylko Ty.</li><li>Jedno kliknięcie robi z wydarzenia zadanie. Reguła, na początku wyłączona, robi to za Ciebie dla wpisów, które zaczynają się od wybranego słowa.</li><li>Dwie strony na telefon: „Dziś i jutro” z odhaczaniem tego, co ma termin, oraz „Do zatwierdzenia” z gotową pracą agentów AI.</li><li>Pasek boczny ma papierowe tło stron Skribly i literę w innym kolorze dla każdego projektu.</li></ul>",
+      "date_published": "2026-12-31T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.7.0",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.7.0",
+      "title": "Skribly Tracker 0.7.0",
+      "content_html": "<ul><li>Odpowiesz agentowi kodującemu na stronie jego zadania: znacznik mówi, że czeka, a Twoja wiadomość trafia prosto do jego sesji.</li><li>Dziennik sesji pokazuje, kto dodał każdy wpis: osoba czy agent.</li><li>Każde zadanie ma plik TASK.md z opisem i komentarzami, na którym agent może pracować.</li><li>Strona zadania jest spokojniejsza, a zapis pracy pokazuje koszt każdego modelu i jest czytelny na telefonie.</li></ul>",
+      "date_published": "2026-12-26T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.6.0",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.6.0",
+      "title": "Skribly Tracker 0.6.0",
+      "content_html": "<ul><li>Członkowie i role w projekcie: decydujesz, kto widzi projekt, kto w nim pracuje i kto nim zarządza.</li><li>Wiki w każdym projekcie, z drzewem stron i wcześniejszymi wersjami każdej z nich.</li><li>Wykres Gantta się przesuwa: przeciągasz pasek, żeby zmienić daty, i łączysz zadania, które ruszają po zakończeniu innych.</li><li>Podprojekty oraz wykresy utworzonych i zamkniętych zadań w przeglądzie projektu.</li><li>Miejsce na zapis pracy agenta kodującego przy zadaniu: sesje, tokeny, sprawdzenia i zgody, z miesięcznym limitem na projekt. Agenci zaczną go wysyłać od następnego wydania.</li></ul>",
+      "date_published": "2026-12-25T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.5.0",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.5.0",
+      "title": "Skribly Tracker 0.5.0",
+      "content_html": "<ul><li>Nowy wygląd: podpisany pasek boczny, który się zwija, jeden górny pasek z wyszukiwarką i przyciskiem „Nowe zadanie”, a na telefonie wysuwane menu.</li><li>Nowa strona startowa: Twoje zadania ze zmianą statusu w wierszu, terminy na siedem dni, zadania utworzone i zamknięte w ośmiu tygodniach oraz postęp każdego projektu.</li><li>Dane konta, hasło, logowanie dwuetapowe i urządzenia są o jedno kliknięcie dalej, w Skribly ID, a „Wyloguj się” to wyraźny przycisk.</li></ul>",
+      "date_published": "2026-12-25T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.4.0",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.4.0",
+      "title": "Skribly Tracker 0.4.0",
+      "content_html": "<ul><li>Import zadań z pliku CSV: dopasuj kolumny, zobacz, co powstanie, i wczytaj do 2000 wierszy.</li><li>Własne pola w projekcie i typie zadania: tekst, liczby, daty, tak lub nie i listy.</li><li>Administrator ustala, jaki status może nastąpić po jakim, osobno dla każdego typu zadania.</li><li>Zmiana wielu zadań naraz, menu wiersza i zapis listy do CSV.</li><li>Historia zadania pokazuje, co zmieniło się w opisie, kto oddał zadanie agentowi i kto je odebrał.</li></ul>",
+      "date_published": "2026-12-24T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.3.0",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.3.0",
+      "title": "Skribly Tracker 0.3.0",
+      "content_html": "<ul><li>Wykres Gantta, kalendarz, wersje i plan wydań w każdym projekcie.</li><li>Podzadania z datą rozpoczęcia i postępem oraz relacje między zadaniami.</li><li>Zapisane widoki listy zadań, grupowane według projektu, typu, statusu, priorytetu lub osoby.</li><li>Nowy raport czasu; zapisany czas można poprawić i usunąć.</li><li>Skrzynka powiadomień i sesje agentów śledzone na żywo na stronie zadania.</li></ul>",
+      "date_published": "2026-12-22T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.2.0",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.2.0",
+      "title": "Skribly Tracker 0.2.0",
+      "content_html": "<ul><li>Skribly Tracker działa pod adresem tracker.skribly.pl, a logowanie idzie przez Skribly ID.</li><li>Nowy wygląd wspólny z innymi aplikacjami Skribly: dzienny, nocny i w wysokim kontraście.</li><li>Zadanie można oddać agentowi, a jego sesje zostają przy zadaniu.</li><li>Podpowiedzi podobnych zadań podczas pisania nowego.</li></ul>",
+      "date_published": "2026-12-12T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.1.27",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.1.27",
+      "title": "Skribly Tracker 0.1.27",
+      "content_html": "<ul><li>README podaje rolę każdego z pięciu autorów.</li></ul>",
+      "date_published": "2026-11-07T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.1.20",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.1.20",
+      "title": "Skribly Tracker 0.1.20",
+      "content_html": "<ul><li>Każda strona ma panel dostępności z rozmiarem tekstu, kontrastem, czcionkami i ruchem.</li></ul>",
+      "date_published": "2026-11-06T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.1.16",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.1.16",
+      "title": "Skribly Tracker 0.1.16",
+      "content_html": "<ul><li>Interfejs i logo przyjmują nazwę Skribly.</li><li>Webhooki wysyłają nagłówki <code>X-Skribly</code> obok starszych, więc istniejące odbiorniki działają dalej.</li></ul>",
+      "date_published": "2026-11-05T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.1.9",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.1.9",
+      "title": "Skribly Tracker 0.1.9",
+      "content_html": "<ul><li>REST API v1 ma dokumentację z przykładami curl i OpenAPI 3.1.</li></ul>",
+      "date_published": "2026-10-29T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.1.8",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.1.8",
+      "title": "Skribly Tracker 0.1.8",
+      "content_html": "<ul><li>Tracker dostaje logo rodziny i błękitny akcent.</li></ul>",
+      "date_published": "2026-10-29T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.1.7",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.1.7",
+      "title": "Skribly Tracker 0.1.7",
+      "content_html": "<ul><li>Testy obejmują API, uprawnienia i ścieżki w przeglądarce.</li></ul>",
+      "date_published": "2026-10-29T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.1.5",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.1.5",
+      "title": "Skribly Tracker 0.1.5",
+      "content_html": "<ul><li>Tracker działa w Dockerze.</li></ul>",
+      "date_published": "2026-10-29T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.1.3",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.1.3",
+      "title": "Skribly Tracker 0.1.3",
+      "content_html": "<ul><li>Interfejs w przeglądarce: pulpit, tablica Kanban, lista i strony zadań.</li><li>Demonstracyjny obszar roboczy z poleceniami do tokenów i przykładowych danych.</li></ul>",
+      "date_published": "2026-10-29T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/pl/changelog/#tracker-0.1.2",
+      "url": "https://skribly.pl/pl/changelog/#tracker-0.1.2",
+      "title": "Skribly Tracker 0.1.2",
+      "content_html": "<ul><li>Pierwsza wersja, na Laravel 12.</li></ul>",
+      "date_published": "2026-10-29T00:00:00.000Z",
+      "tags": [
+        "Skribly Tracker"
+      ]
+    }
+  ]
+}

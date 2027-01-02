@@ -1,0 +1,60 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "New releases of Skribly Hub",
+  "home_page_url": "https://skribly.pl/changelog/",
+  "feed_url": "https://skribly.pl/changelog/hub.json",
+  "description": "What changed in each app, rewritten in plain words from the GitHub release notes. Releases with no visible change are left out.",
+  "language": "en",
+  "items": [
+    {
+      "id": "https://skribly.pl/changelog/#hub-0.5.0",
+      "url": "https://skribly.pl/changelog/#hub-0.5.0",
+      "title": "Skribly Hub 0.5.0",
+      "content_html": "<ul><li>The start page shows your organisation at a glance: people, activity by day, the latest changes, your account and your apps.</li><li>When the Today page waits for a second sign-in step, it says so once and leads to the place where you turn it on.</li><li>The audit page searches by person, app, action and day, and downloads the matching entries as CSV.</li></ul>",
+      "date_published": "2026-12-31T00:00:00.000Z",
+      "tags": [
+        "Skribly Hub"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#hub-0.4.0",
+      "url": "https://skribly.pl/changelog/#hub-0.4.0",
+      "title": "Skribly Hub 0.4.0",
+      "content_html": "<ul><li>A new page, Today: a grid of widgets from your apps that you add, move, resize and set by pointer, by keyboard or from a menu.</li><li>The first widgets come from the Tracker: your open issues, what is due this week and the agent sessions of today.</li><li>Everybody keeps a layout of their own, and an owner or administrator sets the one new people start with.</li><li>The activity chart is readable on a phone.</li></ul>",
+      "date_published": "2026-12-26T00:00:00.000Z",
+      "tags": [
+        "Skribly Hub"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#hub-0.3.0",
+      "url": "https://skribly.pl/changelog/#hub-0.3.0",
+      "title": "Skribly Hub 0.3.0",
+      "content_html": "<ul><li>A start page for everyone: your apps and their state, the people and roles of the organisation and, for administrators, its activity by day.</li><li>The same frame as the Tracker: a sidebar, one top bar with search and a switcher between apps.</li><li>Links to your account, password, two-step sign-in and devices in Skribly ID, and a clear \"Sign out\" button.</li><li>An access token past its date is shown as expired.</li></ul>",
+      "date_published": "2026-12-25T00:00:00.000Z",
+      "tags": [
+        "Skribly Hub"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#hub-0.2.0",
+      "url": "https://skribly.pl/changelog/#hub-0.2.0",
+      "title": "Skribly Hub 0.2.0",
+      "content_html": "<ul><li>The tools of Hub reach agents through the Skribly MCP gateway, with the rights of the person who signed in.</li></ul>",
+      "date_published": "2026-12-23T00:00:00.000Z",
+      "tags": [
+        "Skribly Hub"
+      ]
+    },
+    {
+      "id": "https://skribly.pl/changelog/#hub-0.1.0",
+      "url": "https://skribly.pl/changelog/#hub-0.1.0",
+      "title": "Skribly Hub 0.1.0",
+      "content_html": "<ul><li>Skribly Hub is live at hub.skribly.pl: products, repositories and domains of an organisation in one place.</li><li>An organisation page with invitations, and settings whose language follows you to the other apps.</li></ul>",
+      "date_published": "2026-12-12T00:00:00.000Z",
+      "tags": [
+        "Skribly Hub"
+      ]
+    }
+  ]
+}
